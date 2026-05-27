@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engenharia Social</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+    <h1>Portal de Alerta: Engenharia Social</h1>
+    <p>Ricardo Lopes</p>
+</header>
+
+    <nav class="indice-nav">
+        <button onclick="mudarconteudo(1)">O que é Engenharia Social</button>
+        <button onclick="mudarconteudo(2)">Funcionamento</button>
+        <button onclick="mudarconteudo(3)">Ataques</button>
+        <button onclick="mudarconteudo(4)">Dicas</button>
+        <button onclick="mudarconteudo(5)">Contacto</button>
+    </nav>
+    
+    <main class="noticias-destaque">
+        <article class="noticia-grande">
+            <h2 id="titulo-noticia">Portal de Alerta</h2>
+            <p id="texto-noticia">Escolha um tema no menu para aprender sobre os riscos digitais.</p>
+        </article>
+
+        <aside class="dica-rapida">
+            <h3>Dica Rápida</h3>
+            <p>Nunca partilhe códigos recebidos por SMS.</p>
+        </aside>
+    </main>
+
+    <section class="arquivo-noticias">
+        <h3>Notícias Reais</h3>
+        <a href="https://noticias.r7.com/tecnologia-e-ciencia/clientes-da-netflix-sao-vitimas-de-golpes-de-roubo-de-conta-28112019/" target="_blank">Netflix</a>
+        <a href="https://gatefy.com/pt-br/blog/maior-ataque-hacker-twitter-engenharia-social/" target="_blank">Twitter</a>
+        <a href="https://www.bportugal.pt/page/mes-europeu-de-ciberseguranca-ouviu-falar-da-burla-ola-mae-ola-pai" target="_blank">Olá Pai</a>
+        <a href="https://netwrix.com/pt/resources/blog/mgm-cyber-attack/" target="_blank">MGM</a>
+        <a href="https://exame.com/invest/mercados/uber-u1be34-sofre-ataque-hacker-investigacao-interna/" target="_blank">Uber</a>
+    </section>
+
+    <footer class="footer-noticias">
+        <div class="coluna"><div class="icone-bg">📧</div><h4>Phishing</h4><p>Ataque por e-mail para roubar dados</p></div>
+        <div class="coluna"><div class="icone-bg">📱</div><h4>Smishing</h4><p>Ataque por SMS com links maliciosos..</p></div>
+        <div class="coluna"><div class="icone-bg">📞</div><h4>Vishing</h4><p>Ataque por voz (chamada) para enganar a vítima..</p></div>
+        <div class="coluna"><div class="icone-bg">🪤</div><h4>Baiting</h4><p>Uso de uma isca (como uma pen USB ou download) com vírus.</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
